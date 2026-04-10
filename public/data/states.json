@@ -1,0 +1,611 @@
+{
+  "states": [
+    {
+      "id": "andhra-pradesh",
+      "name": "Andhra Pradesh",
+      "abbreviation": "AP",
+      "region": "South",
+      "capital": "Amaravati",
+      "svgPath": "/svgs/Andhra_Pradesh_map_for_WLM-IN.svg",
+      "svgId": "andhra-pradesh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1956 (reorganized 2014 with Telangana separation)",
+        "Population: 49 million",
+        "Capital: Amaravati (new capital under construction)",
+        "Known for Tirupati Temple and IT industry in Visakhapatnam",
+        "Ancient Nalanda University was located in this region"
+      ]
+    },
+    {
+      "id": "arunachal-pradesh",
+      "name": "Arunachal Pradesh",
+      "abbreviation": "AR",
+      "region": "Northeast",
+      "capital": "Itanagar",
+      "svgPath": "/svgs/Arunachal_Pradesh_map_for_WLM-IN.svg",
+      "svgId": "arunachal-pradesh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1987",
+        "Population: 1.4 million",
+        "Capital: Itanagar",
+        "Easternmost state of India, known for pristine forests",
+        "Home to the Kameng and Subansiri rivers"
+      ]
+    },
+    {
+      "id": "assam",
+      "name": "Assam",
+      "abbreviation": "AS",
+      "region": "Northeast",
+      "capital": "Dispur",
+      "svgPath": "/svgs/Assam_map_for_WLM-IN.svg",
+      "svgId": "assam-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1950",
+        "Population: 31 million",
+        "Capital: Dispur",
+        "Home to endangered Indian rhinoceros in Kaziranga National Park",
+        "World-famous for Assam tea production"
+      ]
+    },
+    {
+      "id": "bihar",
+      "name": "Bihar",
+      "abbreviation": "BR",
+      "region": "East",
+      "capital": "Patna",
+      "svgPath": "/svgs/Bihar_map_for_WLM-IN.svg",
+      "svgId": "bihar-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1950",
+        "Population: 104 million",
+        "Capital: Patna",
+        "Home to Nalanda University, ancient center of learning",
+        "Bodh Gaya is the birthplace of Buddhism"
+      ]
+    },
+    {
+      "id": "chhattisgarh",
+      "name": "Chhattisgarh",
+      "abbreviation": "CG",
+      "region": "Central",
+      "capital": "Raipur",
+      "svgPath": "/svgs/Chhattisgarh_map_for_WLM-IN.svg",
+      "svgId": "chhattisgarh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 2000",
+        "Population: 26 million",
+        "Capital: Raipur",
+        "Known as the 'Rice Bowl of India'",
+        "Rich in mineral resources and forests"
+      ]
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "abbreviation": "GA",
+      "region": "West",
+      "capital": "Panaji",
+      "svgPath": "/svgs/Goa_map_for_WLM-IN.svg",
+      "svgId": "goa-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1987",
+        "Population: 1.4 million",
+        "Capital: Panaji",
+        "Smallest state by area, known for beaches and Portuguese architecture",
+        "Popular tourist destination with unique colonial heritage"
+      ]
+    },
+    {
+      "id": "gujarat",
+      "name": "Gujarat",
+      "abbreviation": "GJ",
+      "region": "West",
+      "capital": "Gandhinagar",
+      "svgPath": "/svgs/Gujarat_map_for_WLM-IN.svg",
+      "svgId": "gujarat-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1960",
+        "Population: 61 million",
+        "Capital: Gandhinagar, named after Mahatma Gandhi",
+        "Birthplace of Mahatma Gandhi in Porbandar",
+        "Home to the Statue of Unity, world's tallest statue"
+      ]
+    },
+    {
+      "id": "haryana",
+      "name": "Haryana",
+      "abbreviation": "HR",
+      "region": "North",
+      "capital": "Chandigarh",
+      "svgPath": "/svgs/Haryana_map_for_WLM-IN.svg",
+      "svgId": "haryana-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1966",
+        "Population: 25 million",
+        "Capital: Chandigarh (shared with Punjab)",
+        "Surrounds Delhi on three sides",
+        "Leading agricultural state producing wheat and rice"
+      ]
+    },
+    {
+      "id": "himachal-pradesh",
+      "name": "Himachal Pradesh",
+      "abbreviation": "HP",
+      "region": "North",
+      "capital": "Shimla",
+      "svgPath": "/svgs/Himachal_Pradesh_map_for_WLM-IN.svg",
+      "svgId": "himachal-pradesh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1971",
+        "Population: 6.9 million",
+        "Capital: Shimla, historic hill station",
+        "Known for apple orchards and adventure tourism",
+        "Located in the Himalayas with scenic beauty"
+      ]
+    },
+    {
+      "id": "jharkhand",
+      "name": "Jharkhand",
+      "abbreviation": "JH",
+      "region": "East",
+      "capital": "Ranchi",
+      "svgPath": "/svgs/Jharkhand_map_for_WLM-IN.svg",
+      "svgId": "jharkhand-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 2000",
+        "Population: 33 million",
+        "Capital: Ranchi",
+        "Rich in mineral resources: coal, iron, and mica",
+        "Known for waterfalls and tribal culture"
+      ]
+    },
+    {
+      "id": "karnataka",
+      "name": "Karnataka",
+      "abbreviation": "KA",
+      "region": "South",
+      "capital": "Bengaluru",
+      "svgPath": "/svgs/Karnataka_map_for_WLM-IN.svg",
+      "svgId": "karnataka-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1956",
+        "Population: 67 million",
+        "Capital: Bengaluru, the IT capital of India",
+        "Hub of India's information technology and startup ecosystems",
+        "The Western Ghats mountain range runs through this state"
+      ]
+    },
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "abbreviation": "KL",
+      "region": "South",
+      "capital": "Thiruvananthapuram",
+      "svgPath": "/svgs/Kerala_map_for_WLM-IN.svg",
+      "svgId": "kerala-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1956",
+        "Population: 34 million",
+        "Capital: Thiruvananthapuram",
+        "Known as God's Own Country - famous for backwaters and houseboats",
+        "Historically important in spice trade for pepper, cardamom, cinnamon"
+      ]
+    },
+    {
+      "id": "madhya-pradesh",
+      "name": "Madhya Pradesh",
+      "abbreviation": "MP",
+      "region": "Central",
+      "capital": "Bhopal",
+      "svgPath": "/svgs/Madhya_Pradesh_map_for_WLM-IN.svg",
+      "svgId": "madhya-pradesh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1956",
+        "Population: 73 million",
+        "Capital: Bhopal",
+        "Known as the 'Heart of India' due to its central location",
+        "Home to Khajuraho temples and Sanchi Stupa"
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "name": "Maharashtra",
+      "abbreviation": "MH",
+      "region": "West",
+      "capital": "Mumbai",
+      "svgPath": "/svgs/Maharashtra_map_for_WLM-IN.svg",
+      "svgId": "maharashtra-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1960",
+        "Population: 125 million",
+        "Capital: Mumbai, the financial hub of India",
+        "Home to Bollywood, India's Hindi film industry",
+        "Located on the western coast with Arabian Sea"
+      ]
+    },
+    {
+      "id": "manipur",
+      "name": "Manipur",
+      "abbreviation": "MN",
+      "region": "Northeast",
+      "capital": "Imphal",
+      "svgPath": "/svgs/Manipur_map_for_WLM-IN.svg",
+      "svgId": "manipur-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1972",
+        "Population: 2.9 million",
+        "Capital: Imphal",
+        "Known as the 'Jewel of India' for its natural beauty",
+        "Famous for Loktak Lake and classical Manipuri dance"
+      ]
+    },
+    {
+      "id": "meghalaya",
+      "name": "Meghalaya",
+      "abbreviation": "ML",
+      "region": "Northeast",
+      "capital": "Shillong",
+      "svgPath": "/svgs/Meghalaya_map_for_WLM-IN.svg",
+      "svgId": "meghalaya-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1972",
+        "Population: 3.3 million",
+        "Capital: Shillong",
+        "Known as the 'Abode of Clouds' - one of wettest places on Earth",
+        "Famous for Cherrapunji and living root bridges"
+      ]
+    },
+    {
+      "id": "mizoram",
+      "name": "Mizoram",
+      "abbreviation": "MZ",
+      "region": "Northeast",
+      "capital": "Aizawl",
+      "svgPath": "/svgs/Mizoram_map_for_WLM-IN.svg",
+      "svgId": "mizoram-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1987",
+        "Population: 1.1 million",
+        "Capital: Aizawl",
+        "Located in the northeastern region with scenic hills",
+        "Known for bamboo handicrafts and Mizo culture"
+      ]
+    },
+    {
+      "id": "nagaland",
+      "name": "Nagaland",
+      "abbreviation": "NL",
+      "region": "Northeast",
+      "capital": "Kohima",
+      "svgPath": "/svgs/Nagaland_map_for_WLM-IN.svg",
+      "svgId": "nagaland-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1963",
+        "Population: 2 million",
+        "Capital: Kohima",
+        "Known for the Hornbill Festival celebrated in December",
+        "Rich tribal culture and traditional crafts"
+      ]
+    },
+    {
+      "id": "odisha",
+      "name": "Odisha",
+      "abbreviation": "OD",
+      "region": "East",
+      "capital": "Bhubaneswar",
+      "svgPath": "/svgs/Odisha_map_for_WLM-IN.svg",
+      "svgId": "odisha-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1950",
+        "Population: 42 million",
+        "Capital: Bhubaneswar",
+        "Home to Jagannath Temple in Puri, one of the holiest sites",
+        "Known for Odissi classical dance and temple architecture"
+      ]
+    },
+    {
+      "id": "punjab",
+      "name": "Punjab",
+      "abbreviation": "PB",
+      "region": "North",
+      "capital": "Chandigarh",
+      "svgPath": "/svgs/Punjab_outline_shape.svg",
+      "svgId": "punjab-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1966",
+        "Population: 27 million",
+        "Capital: Chandigarh",
+        "The 'Granary of India' - produces significant wheat and rice",
+        "Home to the Golden Temple in Amritsar, holiest site in Sikhism"
+      ]
+    },
+    {
+      "id": "rajasthan",
+      "name": "Rajasthan",
+      "abbreviation": "RJ",
+      "region": "North",
+      "capital": "Jaipur",
+      "svgPath": "/svgs/Rajasthan_map_for_WLM-IN.svg",
+      "svgId": "rajasthan-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1950",
+        "Population: 79 million",
+        "Capital: Jaipur, known as the Pink City",
+        "Home to Hawa Mahal (Palace of Winds), iconic 5-story pink structure",
+        "Includes the Thar Desert, largest state by area in northern India"
+      ]
+    },
+    {
+      "id": "sikkim",
+      "name": "Sikkim",
+      "abbreviation": "SK",
+      "region": "Northeast",
+      "capital": "Gangtok",
+      "svgPath": "/svgs/Sikkim_map_for_WLM-IN.svg",
+      "svgId": "sikkim-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1975",
+        "Population: 610,000",
+        "Capital: Gangtok",
+        "Second smallest state by population with high literacy rate",
+        "Home to Kanchenjunga, the third highest mountain in the world"
+      ]
+    },
+    {
+      "id": "tamil-nadu",
+      "name": "Tamil Nadu",
+      "abbreviation": "TN",
+      "region": "South",
+      "capital": "Chennai",
+      "svgPath": "/svgs/Tamil_Nadu_map_for_WLM-IN.svg",
+      "svgId": "tamil-nadu-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1956",
+        "Population: 72 million",
+        "Capital: Chennai, known as the Detroit of India",
+        "Cradle of Dravidian culture and Tamil language",
+        "Home to Meenakshi Temple in Madurai, one of the oldest temples"
+      ]
+    },
+    {
+      "id": "telangana",
+      "name": "Telangana",
+      "abbreviation": "TG",
+      "region": "South",
+      "capital": "Hyderabad",
+      "svgPath": "/svgs/Telangana_map_for_WLM-IN.svg",
+      "svgId": "telangana-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 2014",
+        "Population: 39 million",
+        "Capital: Hyderabad, IT capital of southern India, known as Cyberabad",
+        "Home to Charminar, iconic monument built in 1591",
+        "Major hub for information technology and pharmaceutical industries"
+      ]
+    },
+    {
+      "id": "tripura",
+      "name": "Tripura",
+      "abbreviation": "TR",
+      "region": "Northeast",
+      "capital": "Agartala",
+      "svgPath": "/svgs/Tripura_map_for_WLM-IN.svg",
+      "svgId": "tripura-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1972",
+        "Population: 3.7 million",
+        "Capital: Agartala",
+        "Known for Ujjayanta Palace and handicrafts",
+        "Located in the northeastern region with tribal culture"
+      ]
+    },
+    {
+      "id": "uttar-pradesh",
+      "name": "Uttar Pradesh",
+      "abbreviation": "UP",
+      "region": "North",
+      "capital": "Lucknow",
+      "svgPath": "/svgs/Uttar_Pradesh_outline_shape.svg",
+      "svgId": "uttar-pradesh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 1950",
+        "Population: 241 million",
+        "Capital: Lucknow, known as the City of Nawabs",
+        "Home to the Taj Mahal in Agra, one of the Seven Wonders of the World",
+        "Varanasi, the City of God, one of the oldest inhabited cities"
+      ]
+    },
+    {
+      "id": "uttarakhand",
+      "name": "Uttarakhand",
+      "abbreviation": "UT",
+      "region": "North",
+      "capital": "Dehradun",
+      "svgPath": "/svgs/Uttarakhand_map_for_WLM-IN.svg",
+      "svgId": "uttarakhand-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Founded: 2000",
+        "Population: 10 million",
+        "Capital: Dehradun",
+        "Known as the 'Land of Gods' with Hindu pilgrimage sites",
+        "Located in the Himalayas with scenic beauty and adventure tourism"
+      ]
+    },
+    {
+      "id": "west-bengal",
+      "name": "West Bengal",
+      "abbreviation": "WB",
+      "region": "East",
+      "capital": "Kolkata",
+      "svgPath": "/svgs/West_Bengal_map_for_WLM-IN.svg",
+      "svgId": "west-bengal-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Founded: 1947",
+        "Population: 92 million",
+        "Capital: Kolkata, formerly Calcutta, was capital of British India",
+        "Birthplace of Bengal Renaissance and home to Nobel laureate Rabindranath Tagore",
+        "Contains Sundarbans, the world's largest mangrove forest"
+      ]
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "abbreviation": "DL",
+      "region": "North",
+      "capital": "New Delhi",
+      "svgPath": "/svgs/Delhi_map_for_WLM-IN.svg",
+      "svgId": "delhi-silhouette",
+      "difficulty": "easy",
+      "facts": [
+        "Union Territory since 1991",
+        "Population: 30 million",
+        "Capital: New Delhi, the capital of India",
+        "Home to Taj Mahal, India Gate, Red Fort and ancient monuments",
+        "Largest metropolitan area in India with rich historical significance"
+      ]
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "abbreviation": "CH",
+      "region": "North",
+      "capital": "Chandigarh",
+      "svgPath": "/svgs/Chandigarh_outline_shape.svg",
+      "svgId": "chandigarh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 1966",
+        "Population: 1.1 million",
+        "Capital: Chandigarh (shared capital of Punjab and Haryana)",
+        "First planned city of independent India, designed by Le Corbusier",
+        "Known for clean streets, parks and modern urban design"
+      ]
+    },
+    {
+      "id": "ladakh",
+      "name": "Ladakh",
+      "abbreviation": "LA",
+      "region": "North",
+      "capital": "Leh",
+      "svgPath": "/svgs/Ladakh_map_for_WLM-IN.svg",
+      "svgId": "ladakh-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 2019",
+        "Population: 274,000",
+        "Capital: Leh",
+        "Located at high altitude in the Himalayas, known as 'Land of High Passes'",
+        "Home to Buddhist monasteries and Pangong Lake"
+      ]
+    },
+    {
+      "id": "jammu-and-kashmir",
+      "name": "Jammu and Kashmir",
+      "abbreviation": "JK",
+      "region": "North",
+      "capital": "Srinagar",
+      "svgPath": "/svgs/Jammu_and_Kashmir_map_for_WLM-IN.svg",
+      "svgId": "jammu-and-kashmir-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 2019",
+        "Population: 12 million",
+        "Capital: Srinagar (winter), Jammu (summer)",
+        "Known as 'Paradise on Earth' for its scenic beauty with mountains and valleys",
+        "Home to Dal Lake and historic Mughal gardens in Srinagar"
+      ]
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "abbreviation": "PY",
+      "region": "South",
+      "capital": "Puducherry",
+      "svgPath": "/svgs/Puducherry_map_for_WLM-IN.svg",
+      "svgId": "puducherry-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 1956",
+        "Population: 1.2 million",
+        "Capital: Puducherry",
+        "Former French colony with unique blend of Indian and French culture",
+        "Known for beaches, temples and the Sri Aurobindo Ashram"
+      ]
+    },
+    {
+      "id": "andaman-and-nicobar-islands",
+      "name": "Andaman and Nicobar Islands",
+      "abbreviation": "AN",
+      "region": "South",
+      "capital": "Port Blair",
+      "svgPath": "/svgs/2024_Lok_Sabha_Andaman_and_Nicobar_Islands_Result_Map.svg",
+      "svgId": "andaman-and-nicobar-islands-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 1956",
+        "Population: 380,000",
+        "Capital: Port Blair",
+        "Archipelago of 572 islands in the Bay of Bengal",
+        "Known for pristine beaches, marine life and Cellular Jail (Kala Pani)"
+      ]
+    },
+    {
+      "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "abbreviation": "DD",
+      "region": "West",
+      "capital": "Daman",
+      "svgPath": "/svgs/2024_Lok_Sabha_Dadra_and_Nagar_Haveli_Result_Map.svg",
+      "svgId": "dadra-and-nagar-haveli-and-daman-and-diu-silhouette",
+      "difficulty": "hard",
+      "facts": [
+        "Union Territory since 2020 (merged from two separate territories)",
+        "Population: 580,000",
+        "Capital: Daman (administrative), Silvassa (Dadra and Nagar Haveli)",
+        "Located on the west coast known for beaches and Portuguese heritage",
+        "Home to tribal communities and diverse cultures"
+      ]
+    }
+  ],
+  "metadata": {
+    "totalStates": 35,
+    "regions": ["North", "South", "East", "West", "Central", "Northeast"],
+    "generatedAt": "2026-04-10T12:00:00Z",
+    "source": "Wikimedia Commons SVG maps + Union Territory maps",
+    "breakdown": {
+      "states": 28,
+      "unionTerritories": 7,
+      "easyLevel": 8,
+      "hardLevel": 27
+    }
+  }
+}
