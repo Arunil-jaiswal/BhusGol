@@ -32,6 +32,8 @@ export interface Game {
   rounds: Round[]
   score: GameScore
   allStates: State[]
+  gameStartTime: number | null
+  gameTotalTime: number
 }
 
 export interface GameState {

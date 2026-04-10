@@ -26,6 +26,8 @@ const initialGameState: Game = {
     points: 0,
   },
   allStates: [],
+  gameStartTime: null,
+  gameTotalTime: 0,
 }
 
 export const useGameStore = create<GameStateType>((set, get) => ({
@@ -51,6 +53,8 @@ export const useGameStore = create<GameStateType>((set, get) => ({
           points: 0,
         },
         allStates: states,
+        gameStartTime: Date.now(),
+        gameTotalTime: 0,
       },
     })
   },
@@ -161,11 +165,16 @@ export const useGameStore = create<GameStateType>((set, get) => ({
     const nextIndex = game.currentRoundIndex + 1
 
     if (nextIndex >= game.rounds.length) {
-      // Game is complete
+      // Game is complete - calculate total time
+      const totalSeconds = game.gameStartTime
+        ? Math.floor((Date.now() - game.gameStartTime) / 1000)
+        : 0
+
       set({
         game: {
           ...game,
           status: 'completed',
+          gameTotalTime: totalSeconds,
         },
       })
     } else {

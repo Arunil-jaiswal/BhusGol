@@ -5,6 +5,12 @@
 
 import { useGame } from '../hooks/useGame'
 
+function formatTime(seconds: number): string {
+  const mins = Math.floor(seconds / 60)
+  const secs = seconds % 60
+  return `${mins}m ${secs}s`
+}
+
 export function ResultsScreen() {
   const { game, resetGame } = useGame()
 
@@ -26,7 +32,7 @@ export function ResultsScreen() {
 
         {/* Score Summary */}
         <div className="bg-white rounded-lg shadow-lg p-8 mb-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-8">
             {/* Final Score */}
             <div className="text-center">
               <div className="text-4xl font-bold text-blue-600">{score.points.toFixed(1)}</div>
@@ -49,6 +55,12 @@ export function ResultsScreen() {
             <div className="text-center">
               <div className="text-4xl font-bold text-yellow-600">{score.hintsUsed}</div>
               <p className="text-gray-600 text-sm">Hints Used</p>
+            </div>
+
+            {/* Total Time */}
+            <div className="text-center">
+              <div className="text-4xl font-bold text-purple-600">{formatTime(game.gameTotalTime)}</div>
+              <p className="text-gray-600 text-sm">Total Time</p>
             </div>
           </div>
 
